@@ -1,0 +1,10 @@
+blocklist aoc_unit_test_dev
+blocklist mali_kutf
+blocklist mali_kutf_clk_rate_trace_test_portal
+blocklist sscoredump_sample_test
+blocklist sscoredump_test
+blocklist rt4539_bl
+blocklist cs40l26_i2c
+blocklist sec_touch
+blocklist syna_touch
+blocklist bcmdhd4389
